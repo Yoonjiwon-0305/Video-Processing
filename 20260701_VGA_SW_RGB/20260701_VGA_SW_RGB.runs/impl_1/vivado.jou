@@ -1,0 +1,12 @@
+#-----------------------------------------------------------
+# Vivado v2020.2 (64-bit)
+# SW Build 3064766 on Wed Nov 18 09:12:45 MST 2020
+# IP Build 3064653 on Wed Nov 18 14:17:31 MST 2020
+# Start of session at: Wed Jul  1 15:14:03 2026
+# Process ID: 27148
+# Current directory: D:/workplace/Video Processing/20260701_VGA_SW_RGB/20260701_VGA_SW_RGB.runs/impl_1
+# Command line: vivado.exe -log VGA_SW_top.vdi -applog -product Vivado -messageDb vivado.pb -mode batch -source VGA_SW_top.tcl -notrace
+# Log file: D:/workplace/Video Processing/20260701_VGA_SW_RGB/20260701_VGA_SW_RGB.runs/impl_1/VGA_SW_top.vdi
+# Journal file: D:/workplace/Video Processing/20260701_VGA_SW_RGB/20260701_VGA_SW_RGB.runs/impl_1\vivado.jou
+#-----------------------------------------------------------
+source VGA_SW_top.tcl -notrace

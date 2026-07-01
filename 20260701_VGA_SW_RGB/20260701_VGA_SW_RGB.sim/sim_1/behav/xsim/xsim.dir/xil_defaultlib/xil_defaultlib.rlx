@@ -1,0 +1,9 @@
+0.7
+2020.2
+Nov 18 2020
+09:47:47
+D:/workplace/Video Processing/20260701_VGA_SW_RGB/20260701_VGA_SW_RGB.sim/sim_1/behav/xsim/glbl.v,1605673889,verilog,,,,glbl,,uvm,,,,,,
+D:/workplace/Video Processing/20260701_VGA_SW_RGB/20260701_VGA_SW_RGB.srcs/sim_1/new/tb_vga_sw.sv,1782884902,systemVerilog,,,,tb_vga_sw,,uvm,,,,,,
+D:/workplace/Video Processing/20260701_VGA_SW_RGB/20260701_VGA_SW_RGB.srcs/sources_1/new/VGA_Decoder.sv,1782884588,systemVerilog,,D:/workplace/Video Processing/20260701_VGA_SW_RGB/20260701_VGA_SW_RGB.srcs/sources_1/new/VGA_RGB_SW.sv,,VGA_Decoder;pclk_gen;pixel_counter;vga_decoder,,uvm,,,,,,
+D:/workplace/Video Processing/20260701_VGA_SW_RGB/20260701_VGA_SW_RGB.srcs/sources_1/new/VGA_RGB_SW.sv,1782884467,systemVerilog,,D:/workplace/Video Processing/20260701_VGA_SW_RGB/20260701_VGA_SW_RGB.srcs/sources_1/new/VGA_SW_top.sv,,VGA_RGB_SW,,uvm,,,,,,
+D:/workplace/Video Processing/20260701_VGA_SW_RGB/20260701_VGA_SW_RGB.srcs/sources_1/new/VGA_SW_top.sv,1782884499,systemVerilog,,D:/workplace/Video Processing/20260701_VGA_SW_RGB/20260701_VGA_SW_RGB.srcs/sim_1/new/tb_vga_sw.sv,,VGA_SW_top,,uvm,,,,,,

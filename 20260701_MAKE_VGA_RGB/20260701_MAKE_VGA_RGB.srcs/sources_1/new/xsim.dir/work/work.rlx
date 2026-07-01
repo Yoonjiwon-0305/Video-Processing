@@ -1,0 +1,7 @@
+0.7
+2020.2
+Nov 18 2020
+09:47:47
+d:/workplace/Video Processing/20260701_MAKE_VGA_RGB/20260701_MAKE_VGA_RGB.srcs/sources_1/new/VGA_Decoder.sv,1782889615,systemVerilog,,,,VGA_Decoder;pclk_gen;pixel_counter;vga_decoder,,,,,,,,
+d:/workplace/Video Processing/20260701_MAKE_VGA_RGB/20260701_MAKE_VGA_RGB.srcs/sources_1/new/VGA_RGB_SW.sv,1782894139,systemVerilog,,,,VGA_RGB_SW,,,,,,,,
+d:/workplace/Video Processing/20260701_MAKE_VGA_RGB/20260701_MAKE_VGA_RGB.srcs/sources_1/new/VGA_SW_top.sv,1782889780,systemVerilog,,,,VGA_SW_top,,,,,,,,
