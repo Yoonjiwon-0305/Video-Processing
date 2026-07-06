@@ -1,0 +1,16 @@
+{
+  "flags": "-f 20260706_OV7670_CAM/20260706_OV7670_CAM.ip_user_files/sim_scripts/clk_wiz_0/xcelium/run.f",
+  "index": [
+    {
+      "dirs": [
+        "20260706_OV7670_CAM/20260706_OV7670_CAM.ip_user_files/sim_scripts/clk_wiz_0/xcelium"
+      ],
+      "excludeDirs": [
+        "build",
+        "sim",
+        "node_modules"
+      ]
+    }
+  ],
+  "build": "20260706_OV7670_CAM/20260706_OV7670_CAM.ip_user_files/sim_scripts/clk_wiz_0/xcelium/run.f"
+}
